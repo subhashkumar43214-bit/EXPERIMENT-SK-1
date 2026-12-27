@@ -1,181 +1,83 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#020817">
-  <title>EXPERIMENT-SK-1 | Subhash Kumar</title>
-  <style>
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{
-      font-family:Arial,Helvetica,sans-serif;color:#f7fbff;
-      background:#020817;
-      background-image:radial-gradient(ellipse at 78% 25%,rgba(0,132,255,.20),transparent 38%),
-                       radial-gradient(ellipse at 15% 55%,rgba(0,205,255,.10),transparent 32%);
-      line-height:1.55
-    }
-    a{color:inherit;text-decoration:none}
-    .topbar{
-      display:flex;align-items:center;justify-content:space-between;gap:18px;
-      padding:15px 4%;border-bottom:2px solid #00cfff;background:rgba(1,8,20,.96);
-      position:sticky;top:0;z-index:10
-    }
-    .brand{font-size:clamp(18px,2.4vw,29px);font-weight:900;font-style:italic;letter-spacing:.4px}
-    .brand span{color:#00d9ff}
-    .brand-mark{color:#00d9ff;margin-right:8px}
-    nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-    nav a{font-weight:700;color:#e9f5ff}
-    nav a:hover{color:#00d9ff}
-    .subscribe{
-      display:inline-block;background:#f01818;color:white;font-weight:900;
-      padding:10px 18px;border-radius:10px;box-shadow:0 0 18px rgba(255,0,0,.28)
-    }
-    .hero{
-      min-height:480px;display:grid;grid-template-columns:1.25fr .75fr;
-      align-items:center;gap:25px;padding:55px 6% 35px;overflow:hidden;
-      background:linear-gradient(100deg,rgba(1,8,20,.97),rgba(0,38,75,.62),rgba(1,8,20,.92))
-    }
-    .eyebrow{color:#ffe500;font-size:clamp(15px,2vw,22px);font-weight:900;letter-spacing:1px}
-    h1{font-size:clamp(38px,6.2vw,78px);line-height:1.02;margin:12px 0;color:white;font-weight:1000;font-style:italic}
-    h1 span{color:#00d9ff;text-shadow:0 0 22px rgba(0,217,255,.35)}
-    .welcome{font-size:clamp(18px,2.7vw,31px);font-style:italic;margin:18px 0 25px}
-    .welcome span{color:#ffe500}
-    .tagline{
-      display:inline-block;margin-top:25px;padding:10px 18px;border:2px solid #00d9ff;
-      transform:skew(-10deg);font-weight:800;background:rgba(0,30,60,.55)
-    }
-    .portrait-wrap{display:flex;justify-content:center;align-items:center;position:relative}
-    .portrait-wrap:before{content:"";position:absolute;width:85%;aspect-ratio:1;border-radius:50%;
-      background:#00aaff;filter:blur(65px);opacity:.35}
-    .portrait{
-      position:relative;width:min(100%,370px);aspect-ratio:4/5;object-fit:cover;object-position:center 24%;
-      border-radius:48% 48% 18px 18px;border:3px solid #00d9ff;
-      box-shadow:0 0 18px #00cfff,0 0 55px rgba(0,145,255,.55)
-    }
-    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:10px 4% 28px}
-    .feature,.panel{
-      border:1.5px solid #00cfff;border-radius:16px;
-      background:linear-gradient(145deg,rgba(5,28,55,.95),rgba(1,9,22,.95));
-      box-shadow:0 0 16px rgba(0,174,255,.22)
-    }
-    .feature{padding:20px 14px;display:flex;align-items:center;gap:12px;min-height:105px}
-    .feature .emoji{font-size:35px}
-    .feature h3{font-size:18px}
-    .feature p{font-size:13px;color:#c6d7e8}
-    .lower{display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px;padding:0 4% 28px}
-    .panel{padding:20px}
-    .panel h2{font-size:23px;margin-bottom:10px}
-    .panel h2 .blue{color:#00d9ff}
-    .socials{display:flex;justify-content:space-around;gap:12px;text-align:center;margin-top:18px}
-    .socials a{display:flex;flex-direction:column;align-items:center;font-weight:700;font-size:14px}
-    .social-icon{font-size:30px;margin-bottom:5px}
-    .dream{display:flex;flex-direction:column;justify-content:center;text-align:center}
-    .dream strong{font-size:clamp(23px,3vw,34px);font-style:italic;color:#ffe500}
-    .dream span{font-size:clamp(20px,2.5vw,29px);font-style:italic}
-    footer{text-align:center;padding:18px;border-top:2px solid #00cfff;color:#c8d7e5;background:#010713}
-    footer b{color:#00d9ff}
-    @media(max-width:850px){
-      .topbar{flex-wrap:wrap;justify-content:center}
-      nav{justify-content:center;gap:14px}
-      .hero{grid-template-columns:1fr;text-align:center;padding-top:40px}
-      .portrait{width:min(68%,300px)}
-      .features{grid-template-columns:repeat(2,1fr)}
-      .lower{grid-template-columns:1fr 1fr}
-      .about{grid-column:1/-1}
-    }
-    @media(max-width:520px){
-      .topbar{position:static}
-      nav{gap:12px;font-size:14px}
-      .hero{padding:38px 5% 28px}
-      .features{grid-template-columns:1fr;padding-left:5%;padding-right:5%}
-      .lower{grid-template-columns:1fr;padding-left:5%;padding-right:5%}
-      .about{grid-column:auto}
-      .portrait{width:min(75%,280px)}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MR. SUBHASH KUMAR की Personal Website">
+<title>MR. SUBHASH KUMAR</title>
+<style>
+:root{--bg:#050914;--panel:#0c172a;--blue:#087cff;--bright:#168cff;--cyan:#67d5ff;--text:#f4f8ff;--muted:#c6d2e5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.65;background:radial-gradient(ellipse at 50% 0%,#102c55 0%,#08162b 32%,#050914 72%);background-attachment:fixed;min-height:100vh}
+a{text-decoration:none;color:inherit}
+.container{width:min(1080px,91%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,15,32,.94);border-bottom:1px solid #087cff;backdrop-filter:blur(12px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:17px;font-weight:800;letter-spacing:1px;color:var(--cyan)}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{font-size:14px;color:#dce8f8}
+nav a:hover{color:var(--cyan)}
+.hero{padding:88px 0 82px;text-align:left;background:radial-gradient(ellipse at 78% 38%,#163d70 0%,#0b1b34 35%,transparent 72%)}
+.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:48px}
+.eyebrow{display:inline-block;color:var(--cyan);border:1px solid #24649b;background:#0b2542;padding:5px 13px;border-radius:30px;font-size:12px;letter-spacing:1.5px}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:19px 0 14px}
+h1 span{color:var(--cyan)}
+.intro{color:var(--muted);font-size:17px;max-width:520px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:25px;font-weight:700;font-size:14px;border:1px solid var(--blue)}
+.btn.primary{background:var(--blue);color:white;box-shadow:0 8px 25px #168cff35}
+.btn.secondary{color:#dcecff;background:#0b1728}
+.photo-wrap{justify-self:center;padding:10px;border:1px solid #168cff;border-radius:28px;background:linear-gradient(145deg,#153e69,#0a1425);box-shadow:0 0 28px #087cff55}
+.photo{display:block;width:min(290px,62vw);height:350px;object-fit:cover;object-position:center 25%;border-radius:20px}
+section{padding:70px 0}
+.section-heading{text-align:center;font-size:29px;margin-bottom:30px;color:#39aaff}
+.section-heading:after{content:"";display:block;width:54px;height:3px;background:var(--blue);border-radius:5px;margin:11px auto}
+.about,.contact{max-width:780px;margin:auto;padding:30px;background:rgba(12,23,42,.92);border:1px solid #123e70;border-radius:18px;text-align:center;box-shadow:0 15px 45px #0005}
+.about p,.contact p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.item{padding:25px 20px;background:rgba(12,23,42,.94);border:1px solid #123e70;border-radius:16px;text-align:center}
+.item .icon{font-size:29px;color:var(--cyan);margin-bottom:8px}
+.item p{font-size:14px;color:var(--muted);margin-top:6px}
+.socials{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.socials a{padding:10px 18px;background:#10294a;border:1px solid #205b91;border-radius:9px}
+.socials a:hover{background:#164574}
+footer{text-align:center;padding:23px;border-top:1px solid #087cff;background:#080f20;color:#9eb8d9;font-size:13px}
+@media(max-width:720px){.nav{padding:15px 0;flex-direction:column}.hero{padding:58px 0;text-align:center}.hero-inner{grid-template-columns:1fr;gap:35px}.intro{margin:auto}.buttons{justify-content:center}.photo{height:310px}.grid{grid-template-columns:1fr}section{padding:55px 0}nav{justify-content:center;gap:17px}}
+</style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home"><span class="brand-mark">⚛</span> EXPERIMENT-<span>SK-1</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#home">⌂ Home</a>
-      <a href="#about">About</a>
-      <a href="#videos">▶ Videos</a>
-      <a href="#gallery">▧ Gallery</a>
-      <a href="#contact">✉ Contact</a>
-    </nav>
-    <a class="subscribe" href="https://youtube.com/@experiment-sk-1" target="_blank" rel="noopener">▶ Subscribe</a>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div>
-        <div class="eyebrow">━━━━ Science &nbsp; | &nbsp; Experiments &nbsp; | &nbsp; Technology ━━━━</div>
-        <h1>EXPERIMENT-<span>SK-1</span></h1>
-        <p class="welcome">Welcome to my <span>Science Experiment</span> Channel!</p>
-        <a class="subscribe" href="https://youtube.com/@experiment-sk-1" target="_blank" rel="noopener">▶ SUBSCRIBE NOW</a>
-        <p class="tagline">आइए, विज्ञान की दुनिया को मिलकर खोजें...</p>
-      </div>
-      <div class="portrait-wrap">
-        <img class="portrait" src="profile.jpg" alt="Subhash Kumar profile photo">
-      </div>
-    </section>
-
-    <section class="features" id="videos">
-      <a class="feature" href="#gallery"><span class="emoji">🧪</span><div><h3>Science Experiments</h3><p>Crazy Experiments</p></div></a>
-      <a class="feature" href="https://youtube.com/@experiment-sk-1" target="_blank" rel="noopener"><span class="emoji">▶️</span><div><h3>Latest Videos</h3><p>Watch Now</p></div></a>
-      <a class="feature" href="#about"><span class="emoji">💡</span><div><h3>Amazing Ideas</h3><p>Explore Science</p></div></a>
-      <a class="feature" href="#gallery"><span class="emoji">⚙️</span><div><h3>Technology</h3><p>Tech Updates</p></div></a>
-    </section>
-
-    <section class="lower">
-      <div class="panel about" id="about">
-        <h2><span class="blue">●</span> About Me</h2>
-        <p>Hello Friends!</p>
-        <p>Welcome to my YouTube Channel <b style="color:#ffe500">EXPERIMENT-SK-1</b>.</p>
-        <p>यहाँ आपको Science Experiments, Technology और नई-नई जानकारी मिलेगी।</p>
-        <p>Subscribe करें और हमारी विज्ञान की दुनिया का हिस्सा बनें!</p>
-        <p style="text-align:right;color:#00d9ff;font-style:italic;font-size:22px;margin-top:10px">— Subhash Kumar</p>
-      </div>
-
-      <div class="panel" id="contact">
-        <h2><span class="blue">●</span> Follow Me On</h2>
-        <div class="socials">
-          <a href="https://youtube.com/@experiment-sk-1" target="_blank" rel="noopener"><span class="social-icon">▶️</span>YouTube</a>
-          <a href="https://instagram.com/mr_subhash_raja" target="_blank" rel="noopener"><span class="social-icon">📸</span>Instagram<br>mr_subhash_raja</a>
-          <a href="mailto:YOUR-EMAIL@example.com"><span class="social-icon">✉️</span>Email</a>
-        </div>
-      </div><div class="gallery">
-  <div class="photo-card">
-    <img src="photo1.png" alt="Photo 1">
-    <h3>My Photo 1</h3>
-  </div>
-
-  <div class="photo-card">
-    <img src="photo2.png" alt="Photo 2">
-    <h3>My Photo 2</h3>
-  </div>
+<header><div class="container nav">
+<a class="logo" href="#home">MR. SUBHASH KUMAR</a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-inner">
+<div>
+<span class="eyebrow">WELCOME TO MY WEBSITE</span>
+<h1>MR. <span>SUBHASH KUMAR</span></h1>
+<p class="intro">नमस्कार! मेरी personal website पर आपका स्वागत है। यहाँ मेरे बारे में, मेरी रुचियों और मेरे creative work के बारे में जानें।</p>
+<div class="buttons">
+<a class="btn primary" href="#about">मेरे बारे में जानें</a>
+<a class="btn secondary" href="https://youtube.com/@experiment-sk-1" target="_blank" rel="noopener">YouTube चैनल</a>
 </div>
-
-      <div class="panel dream" id="gallery">
-        <strong>Dream Big...</strong>
-        <span>Experiment More...</span>
-        <p style="color:#00d9ff;margin-top:12px">Keep Exploring!</p>
-      </div>
-    </section>
-  </main>
-
-  <footer>© 2026 <b>EXPERIMENT-SK-1</b> &nbsp; | &nbsp; Designed by Subhash Kumar</footer><section id="contact">
-  <h2>CONTACT US</h2>
-  <p>EXPERIMENT-SK-1</p>
-  <p>For Business & Collaboration</p>
-
-  <a href="tel:+918429314354">Call Me</a>
-  <br><br>
-  <a href="https://wa.me/8429314354">WhatsApp Me</a>
-  <br><br>
-  <a href="mailto:subhashkumar43214@gmail.com">Email Me</a>
-  </section>
-</body>
-</html>
+</div>
+<div class="photo-wrap"><img class="photo" src="profile.jpg" alt="Subhash Kumar की प्रोफाइल फोटो"></div>
+</div></section>
+<section id="about"><div class="container"><h2 class="section-heading">मेरे बारे में</h2>
+<div class="about"><p>मेरा नाम <strong>Subhash Kumar</strong> है। मुझे Science, Technology और नई चीजें सीखना पसंद है। इस वेबसाइट के जरिए मैं अपना परिचय और अपना काम आप सभी के साथ साझा कर रहा हूँ।</p></div></div></section>
+<section id="interests"><div class="container"><h2 class="section-heading">मेरी रुचियाँ</h2>
+<div class="grid">
+<div class="item"><div class="icon">⚗</div><h3>Science</h3><p>विज्ञान और सुरक्षित प्रयोगों के बारे में सीखना।</p></div>
+<div class="item"><div class="icon">⌘</div><h3>Technology</h3><p>नई तकनीक और digital दुनिया को जानना।</p></div>
+<div class="item"><div class="icon">▶</div><h3>Video Creation</h3><p>YouTube के लिए creative videos बनाना।</p></div>
+</div></div></section>
+<section id="contact"><div class="container"><h2 class="section-heading">मुझसे जुड़ें</h2>
+<div class="contact"><p>मेरे वीडियो देखें और social media पर जुड़ें।</p><div class="socials">
+<a href="https://youtube.com/@experiment-sk-1" target="_blank" rel="noopener">YouTube</a>
+<a href="https://instagram.com/mr_subhash_raja" target="_blank" rel="noopener">Instagram</a>
+</div></div></div></section>
+</main>
+<footer>© <span id="year"></span> MR. SUBHASH KUMAR · All Rights Reserved</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
